@@ -69,7 +69,9 @@ class Trash extends BaseController
 
         $table = $this->resources[$resource]['table'];
 
-        $this->db->query(
+        $db = \Config\Database::connect();
+
+        $db->query(
             "UPDATE {$table} SET deleted_at = NULL WHERE id = ? AND deleted_at IS NOT NULL",
             [$id]
         );
@@ -89,7 +91,9 @@ class Trash extends BaseController
         $table = $this->resources[$resource]['table'];
 
         try {
-            $this->db->query(
+            $db = \Config\Database::connect();
+
+            $db->query(
                 "DELETE FROM {$table} WHERE id = ? AND deleted_at IS NOT NULL",
                 [$id]
             );
