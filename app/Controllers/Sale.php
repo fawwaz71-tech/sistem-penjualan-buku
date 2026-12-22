@@ -30,6 +30,7 @@ class Sale extends BaseController
         return view('sales/form', array_merge(['title' => 'Tambah Penjualan'], $this->formOptions()));
     }
 
+    // Memproses data transaksi penjualan dan memastikan jumlah stok buku sesuai.
     public function store()
     {
         $customerId = (int) $this->request->getPost('pelanggan_id');
