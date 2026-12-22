@@ -32,3 +32,8 @@ $routes->get('penjualan/create', 'Sale::create');
 $routes->post('penjualan/store', 'Sale::store');
 $routes->get('penjualan/(:num)', 'Sale::show/$1');
 $routes->post('penjualan/(:num)/batal', 'Sale::cancel/$1');
+
+// Tempat Sampah Terpusat
+$routes->get('trash', 'Trash::index');
+$routes->post('trash/(:segment)/(:num)/restore', 'Trash::restore/$1/$2');
+$routes->post('trash/(:segment)/(:num)/delete-permanent', 'Trash::deletePermanent/$1/$2');

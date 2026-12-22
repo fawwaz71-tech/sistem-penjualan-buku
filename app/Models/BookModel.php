@@ -9,11 +9,23 @@ class BookModel extends Model
     protected $table = 'buku';
     protected $primaryKey = 'id';
     protected $allowedFields = [
-        'kode_buku', 'isbn', 'judul', 'kategori_id', 'penulis_id', 'penerbit_id',
-        'tahun_terbit', 'harga', 'stok', 'deskripsi',
+        'kode_buku',
+        'isbn',
+        'judul',
+        'kategori_id',
+        'penulis_id',
+        'penerbit_id',
+        'tahun_terbit',
+        'harga',
+        'stok',
+        'deskripsi',
+        'deleted_at',
     ];
     protected $useTimestamps = true;
     protected $dateFormat = 'datetime';
+
+    protected $useSoftDeletes = true;
+    protected $deletedField = 'deleted_at';
 
     public function getBooksWithRelations(): array
     {

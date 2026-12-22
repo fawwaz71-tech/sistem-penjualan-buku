@@ -42,6 +42,7 @@
         <a href="<?= site_url('pelanggan') ?>">Pelanggan</a>
         <a href="<?= site_url('users') ?>">Pengguna</a>
         <a href="<?= site_url('penjualan') ?>">Penjualan</a>
+        <a href="<?= site_url('trash') ?>">Restore Data</a>
     </div>
     <hr>
     <?php if (session()->getFlashdata('success')): ?>

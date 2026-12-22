@@ -11,4 +11,7 @@ class UserModel extends Model
     protected $allowedFields = ['nama', 'username', 'password', 'role'];
     protected $useTimestamps = true;
     protected $dateFormat = 'datetime';
+    
+   /* protected $useSoftDeletes = true;
+    protected $deletedField = 'deleted_at'; */
 }

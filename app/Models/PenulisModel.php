@@ -8,7 +8,14 @@ class PenulisModel extends Model
 {
     protected $table = 'penulis';
     protected $primaryKey = 'id';
-    protected $allowedFields = ['nama_penulis', 'email', 'biografi'];
+    protected $allowedFields = [
+        'nama_penulis',
+        'email',
+        'biografi',
+        'deleted_at'
+    ];
     protected $useTimestamps = true;
     protected $dateFormat = 'datetime';
+    protected $useSoftDeletes = true;
+    protected $deletedField = 'deleted_at';
 }
