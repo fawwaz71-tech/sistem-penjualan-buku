@@ -44,6 +44,7 @@ class Trash extends BaseController
         ],
     ];
 
+    // Menampilkan seluruh data dari lima kategori yang telah dihapus sementara.
     public function index()
     {
         $data['trash'] = [];
